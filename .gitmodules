@@ -1,0 +1,3 @@
+[submodule "sub"]
+	url = https://github.com/divyam-r25/mhc53060sub.git
+	path = "sub"
